@@ -9,7 +9,7 @@ import sys
 import threading
 import time
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 MiB = 1048576
 D, U = c.c_uint32, c.c_size_t
 
